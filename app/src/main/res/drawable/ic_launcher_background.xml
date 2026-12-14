@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Dark Oscilloscope Background -->
+    <path
+        android:fillColor="#070C16"
+        android:pathData="M0,0h108v108h-108z" />
+
+    <!-- Blueprint Grid Lines -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#14243B"
+        android:strokeWidth="1"
+        android:pathData="M18,0V108 M36,0V108 M54,0V108 M72,0V108 M90,0V108 M0,18H108 M0,36H108 M0,54H108 M0,72H108 M0,90H108" />
+
+    <!-- Blueprint Corner Brackets -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#00F0FF"
+        android:strokeWidth="1.5"
+        android:pathData="M12,24V12H24 M84,12H96V24 M96,84V96H84 M24,96H12V84" />
+</vector>
